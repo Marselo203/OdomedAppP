@@ -1,45 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          xmlns:tools="http://schemas.android.com/tools">
-
+<?xml version="1.0" encoding="utf-8"?><manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET"/>
-
-    <application
-            android:allowBackup="true"
-            android:dataExtractionRules="@xml/data_extraction_rules"
-            android:fullBackupContent="@xml/backup_rules"
-            android:icon="@mipmap/ic_iconapps"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/ic_launcher_round"
-            android:supportsRtl="true"
-            android:theme="@style/Theme.OdomedApp"
-            android:forceDarkAllowed="false"
-            tools:targetApi="31"
-            android:screenOrientation="portrait" tools:ignore="DiscouragedApi">
-
-        <activity android:name=".SplashScreenActivity" android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-        <activity
-                android:name=".LoginActivity"
-                android:exported="true"
-                android:theme="@style/Theme.OdomedApp.NoActionBar">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
-        </activity>
-        <activity
-                android:name=".MainActivity"
-                android:exported="true"
-                android:theme="@style/Theme.OdomedApp.NoActionBar">
-        </activity>
-        <activity android:name=".ui.gallery.CrearCitaActivity"/>
-        <meta-data android:name="preloaded_fonts" android:resource="@array/preloaded_fonts"/>
-    </application>
-
-</manifest>
+    <application            android:allowBackup="true"
+        android:testOnly="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OdomedApp"
+        android:forceDarkAllowed="false"
+        tools:targetApi="31"
+        android:screenOrientation="portrait" tools:ignore="DiscouragedApi">        <!-- Splash Screen -->        <activity android:name=".SplashScreenActivity" android:exported="true">            <intent-filter>                <action android:name="android.intent.action.MAIN" />                <category android:name="android.intent.category.LAUNCHER" />            </intent-filter>        </activity>        <!-- Login Activity -->        <activity                android:name=".LoginActivity"                android:exported="true"                android:theme="@style/Theme.OdomedApp.NoActionBar">        </activity>        <!-- Main Activity -->        <activity                android:name=".MainActivity"                android:exported="true"                android:theme="@style/Theme.OdomedApp.NoActionBar">        </activity>        <!-- Crear Cita Activity -->        <activity android:name=".ui.gallery.CrearCitaActivity"/>        <!-- Metadata -->
+    <meta-data android:name="preloaded_fonts" android:resource="@array/preloaded_fonts"/>    </application></manifest>

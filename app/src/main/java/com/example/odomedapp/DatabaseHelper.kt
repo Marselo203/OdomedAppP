@@ -10,9 +10,9 @@ import kotlinx.coroutines.withContext
 
 class DatabaseHelper(requireContext: Context) {
 
-    private val url = "jdbc:mysql://:22966/clinicaodontologica"
-    private val userDB = ""
-    private val passwordDB = ""
+    private val url = "jdbc:mysql://clinicaodontologica-alvarofredgonza18-47a8.j.aivencloud.com:22966/clinicaodontologica"
+    private val userDB = "avnadmin"
+    private val passwordDB = "AVNS_tBI6tsRv8w5s5yMA1f7"
 
     init {
         val policy = StrictMode.ThreadPolicy.Builder().permitAll().build()
